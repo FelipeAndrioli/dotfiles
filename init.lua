@@ -132,6 +132,9 @@ vim.opt.wildignore:append({ "*.o", "*.obj", "*.pyc", "*.class" })
 vim.opt.redrawtime = 10000
 vim.opt.maxmempattern = 20000
 
+-- Open a file in the explorer with vsplit and to the right 
+vim.opt.splitright = true
+
 vim.g.mapleader = " "
 
 vim.g.mapleader = " "
