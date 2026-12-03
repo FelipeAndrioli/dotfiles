@@ -1,3 +1,7 @@
+if vim.fn.has("win32") == 1 then 
+    vim.env.CC = "gcc"
+end
+
 vim.pack.add({
 	'https://github.com/nvim-lua/plenary.nvim',
 	'https://github.com/nvim-telescope/telescope-fzf-native.nvim',
